@@ -1,20 +1,5 @@
-Name
-====
-
-qcloudsms_java sdk wiki
-
-常见问题
-=================
-
-* [Android Studio使用sdk配置示例](Android Studio使用sdk配置示例)
-* [maven解决org.json冲突示例](maven解决org.json冲突示例)
-
-
-
-===========
-
 Android Studio使用sdk配置示例
----------
+===============================
 
 `注意`: qcloudsms_java 主要提供给java后端开发使用，本质上不支持Android Studio项目开发，也没有在Android Studio项目中充分测试过，请慎重考虑
 
