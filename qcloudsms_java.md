@@ -7,7 +7,7 @@ qcloudsms_java sdk wiki
 =================
 
 * [常见问题](#issues)
-    * [Android Studio如何使用sdk](#f)
+    * [Android Studio如何使用sdk](#Android Studio如何使用sdk)
 
 常见问题
 ===========
@@ -15,4 +15,6 @@ qcloudsms_java sdk wiki
 Android Studio如何使用sdk
 ---------
 
-`NOTE`: `qcloudsms_java 主要提供给java后端开发使用，本质上不支持Android Studio项目开发，也没有在Android Studio项目中充分测试过，请慎重考虑`
+`注意`: `qcloudsms_java 主要提供给java后端开发使用，本质上不支持Android Studio项目开发，也没有在Android Studio项目中充分测试过，请慎重考虑`
+
+
