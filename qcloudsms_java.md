@@ -8,7 +8,6 @@ qcloudsms_java sdk wiki
 
 * [常见问题](#issues)
     * [Android Studio如何使用sdk](#f)
-    * [For Bundle Maintainers](#for-bundle-maintainers)
 
 常见问题
 ===========
