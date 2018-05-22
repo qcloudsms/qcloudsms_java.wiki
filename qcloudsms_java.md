@@ -3,15 +3,14 @@ Name
 
 qcloudsms_java sdk wiki
 
-目录
+常见问题
 =================
 
-* [常见问题](#issues)
-    * [Android Studio使用sdk配置示例](Android Studio使用sdk配置示例)
-    * [maven解决org.json冲突示例](maven解决org.json冲突示例)
+* [Android Studio使用sdk配置示例](Android Studio使用sdk配置示例)
+* [maven解决org.json冲突示例](maven解决org.json冲突示例)
 
 
-常见问题
+
 ===========
 
 Android Studio使用sdk配置示例
