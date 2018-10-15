@@ -1,12 +1,12 @@
 * 使用maven
 
-更新项目pom.xml依赖到最新版本(1.0.5)，再 `mvn update` 即可更新, 示例如下：
+更新项目pom.xml依赖到最新版本(1.0.6)，再 `mvn update` 即可更新, 示例如下：
 
 ```xml
 <dependency>
   <groupId>com.github.qcloudsms</groupId>
   <artifactId>qcloudsms</artifactId>
-  <version>1.0.5</version>
+  <version>1.0.6</version>
 </dependency>
 ```
 
