@@ -7,7 +7,7 @@ android {
     }
 }
 dependencies {
-    compile (group: 'com.github.qcloudsms', name: 'qcloudsms', version: '1.0.2') {
+    compile (group: 'com.github.qcloudsms', name: 'qcloudsms', version: '1.0.6') {
         force = true
     }
 }
