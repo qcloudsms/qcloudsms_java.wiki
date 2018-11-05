@@ -1,0 +1,9 @@
+升级codec至1.11即可解决问题
+```xml
+ <dependency>
+  <groupId>commons-codec</groupId>
+  <artifactId>commons-codec</artifactId>
+  <version>1.11</version>
+  <scope>compile</scope>
+</dependency>
+```
